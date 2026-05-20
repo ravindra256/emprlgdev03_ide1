@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_rlgdev03_id1",
+  "scopeId": "71bd06d093c107109e16f3e1c903d654",
+  "name": "rlgdev03_ide1",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
